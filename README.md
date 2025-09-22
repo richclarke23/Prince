@@ -1,2 +1,2 @@
 # Prince
-I want an to create a video call with a picture that would look very real
+I want to create a video call with a picture movement that would look very real
